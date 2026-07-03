@@ -1,0 +1,26 @@
+{
+  "Name": "IceMan",
+  "Author": "Super Hackio",
+  "Description": "",
+  "RequiredAPIs": [ "ThrowableProjectile_API", "SpinningBox_API", "PinchBGM_API" ],
+  "SupportedGames": [ "SB4" ],
+
+  "ModuleData": [
+    {
+      "ProductMapObj": [
+        {
+          "Name": "IceMan",
+          "Function": "createExtActor<IceMan>",
+          "Include": "IceMan.h"
+        }
+      ],
+      "PostCreateFunc": [
+        {
+          "Name": "IceMan",
+          "Function": "MR::initMarioResourceIce2",
+          "Include": "IceMan.h"
+        }
+      ]
+    }
+  ]
+}
