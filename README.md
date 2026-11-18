@@ -38,7 +38,7 @@ It is adviced to reference the [template mod](https://youtu.be/PfwK-2djr4A) for 
 | --- | --- |
 | GeneratorID | Generator Object ID. Used to link instances of this object to IceMan. |
 | Obj_arg0 | Health. The health left for IceMan at which SW_A activates. |
-| Obj_arg0 | Deactivate after? If set, SW_A will be deactivated once IceMan doesn't have the specified health anymore. |
+| Obj_arg1 | Deactivate after? If set, SW_A will be deactivated once IceMan doesn't have the specified health anymore. |
 | SW_A | Gets activated once the specified health is reached. |
 
 ### SpinningBox
